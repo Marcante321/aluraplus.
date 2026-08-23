@@ -1,2 +1,2 @@
 # aluraplus.
-aprendizado sore html e css 
+aprendizado sobre html e css 
